@@ -1,0 +1,2 @@
+# Faithech-
+Financial/data analyst 
